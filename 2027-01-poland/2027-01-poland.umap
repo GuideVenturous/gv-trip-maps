@@ -3,8 +3,8 @@
  "geometry": {
   "type": "Point",
   "coordinates": [
-   19.665205,
-   50.145245
+   19.66875,
+   50.14374
   ]
  },
  "properties": {
@@ -12,8 +12,8 @@
   "description": "UNESCO World Heritage sites in southern Poland, by train and bus. Plan, may still change.\nIcons: Map Icon Collection (mapiconcollection), CC BY 4.0. The UNESCO World Heritage emblem belongs to UNESCO and is not covered by this licence.",
   "zoom": 8.0,
   "center": [
-   19.665205,
-   50.145245
+   19.66875,
+   50.14374
   ],
   "tilelayer": {
    "name": "OSM Forte EN",
