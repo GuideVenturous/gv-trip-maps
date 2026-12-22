@@ -1,0 +1,163 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.57175,
+      50.0513
+     ],
+     [
+      8.66258,
+      50.10665
+     ]
+    ]
+   },
+   "properties": {
+    "name": "#S8 or #S9, Airport - Frankfurt Hbf",
+    "description": "Sun 27, Wed 30\nStraight line between stations, not the exact track",
+    "_umap_options": {
+     "color": "#FFCC80",
+     "weight": 6,
+     "opacity": 1
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.66258,
+      50.10665
+     ],
+     [
+      8.62941,
+      49.87285
+     ],
+     [
+      8.74596,
+      49.92171
+     ]
+    ]
+   },
+   "properties": {
+    "name": "#RE60 and #RB75, Frankfurt - Darmstadt - Messel",
+    "description": "Sun 27\nStraight line between stations, not the exact track",
+    "_umap_options": {
+     "color": "#FFCC80",
+     "weight": 6,
+     "opacity": 1
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.66258,
+      50.10665
+     ],
+     [
+      8.60701,
+      50.12479
+     ]
+    ]
+   },
+   "properties": {
+    "name": "#S3, #S4 or #S5, Frankfurt Hbf - Rödelheim",
+    "description": "every day\nStraight line between stations, not the exact track",
+    "_umap_options": {
+     "color": "#FFCC80",
+     "weight": 6,
+     "opacity": 1
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.66258,
+      50.10665
+     ],
+     [
+      8.61707,
+      49.68142
+     ],
+     [
+      8.56602,
+      49.65888
+     ]
+    ]
+   },
+   "properties": {
+    "name": "#RE60 and #RB63, Frankfurt - Bensheim - Lorsch",
+    "description": "Mon 28\nStraight line between stations, not the exact track",
+    "_umap_options": {
+     "color": "#FFCC80",
+     "weight": 6,
+     "opacity": 1
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.60701,
+      50.12479
+     ],
+     [
+      8.62112,
+      50.22002
+     ]
+    ]
+   },
+   "properties": {
+    "name": "#S5, Rödelheim - Bad Homburg",
+    "description": "Tue 29\nStraight line between stations, not the exact track",
+    "_umap_options": {
+     "color": "#FFCC80",
+     "weight": 6,
+     "opacity": 1
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      8.62112,
+      50.22002
+     ],
+     [
+      8.56754,
+      50.26858
+     ]
+    ]
+   },
+   "properties": {
+    "name": "Bus #5, Bad Homburg - Saalburg",
+    "description": "Tue 29\nStraight line between stations, not the exact track",
+    "_umap_options": {
+     "color": "#C5E1A5",
+     "weight": 6,
+     "opacity": 1
+    }
+   }
+  }
+ ]
+}
