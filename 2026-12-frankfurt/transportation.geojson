@@ -28,6 +28,28 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
+     14.27057,
+     50.10205
+    ]
+   },
+   "properties": {
+    "name": "Prague Airport",
+    "description": "Sun 27, Wed 30\nOur flights to and from Frankfurt (planned).",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-airport.png",
+     "iconClass": "Raw",
+     "iconSize": 36,
+     "iconOpacity": 1,
+     "showLabel": null,
+     "labelDirection": "right"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
      8.66258,
      50.10665
     ]
