@@ -9,7 +9,7 @@
  },
  "properties": {
   "name": "GuideVenturous - Frankfurt Trip, 27-30 Dec 2026",
-  "description": "Three UNESCO World Heritage sites around Frankfurt, by train and bus. Plan, may still change.\nIcons: Map Icon Collection (mapiconcollection), CC BY 4.0",
+  "description": "Three UNESCO World Heritage sites around Frankfurt, by train and bus. Plan, may still change.\nIcons: Map Icon Collection (mapiconcollection), CC BY 4.0. The UNESCO World Heritage emblem belongs to UNESCO and is not covered by this licence.",
   "zoom": 9,
   "center": [
    8.660305000000001,
@@ -28,7 +28,7 @@
   "locateControl": true,
   "embedControl": true,
   "onLoadPanel": "none",
-  "longCredit": "Icons: Map Icon Collection (mapiconcollection), CC BY 4.0"
+  "longCredit": "Icons: Map Icon Collection (mapiconcollection), CC BY 4.0. The UNESCO World Heritage emblem belongs to UNESCO and is not covered by this licence."
  },
  "layers": [
   {
