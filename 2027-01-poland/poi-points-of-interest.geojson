@@ -1,0 +1,49 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     18.8,
+     50.43003
+    ]
+   },
+   "properties": {
+    "name": "Black Trout Adit",
+    "description": "Mon 4\nBoat ride underground at 12:00. Part of the Tarnowskie Góry site. Pin on the Ewa shaft; check where our tour starts.",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-poi-mine.png",
+     "iconClass": "Raw",
+     "iconSize": 36,
+     "iconOpacity": 1,
+     "showLabel": null,
+     "labelDirection": "right"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     19.93611,
+     50.05475
+    ]
+   },
+   "properties": {
+    "name": "Wawel Castle",
+    "description": "Wed 6, evening\nPart of the Historic Centre of Kraków.",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-poi-castle.png",
+     "iconClass": "Raw",
+     "iconSize": 36,
+     "iconOpacity": 1,
+     "showLabel": null,
+     "labelDirection": "right"
+    }
+   }
+  }
+ ]
+}
