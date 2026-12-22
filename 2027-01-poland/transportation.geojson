@@ -100,7 +100,7 @@
    },
    "properties": {
     "name": "Oświęcim Railway Station",
-    "description": "Tue 5\nTrain from Katowice, then on to Kraków.",
+    "description": "Thu 7\nTrain from Kraków and back.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -166,7 +166,7 @@
    },
    "properties": {
     "name": "Kalwaria Zebrzydowska Lanckorona Station",
-    "description": "Thu 7\nTrain from Kraków Główny.",
+    "description": "Wed 6\nTrain from Kraków Główny.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -188,7 +188,7 @@
    },
    "properties": {
     "name": "Bochnia Railway Station",
-    "description": "Thu 7, Fri 8\nTrain from Kraków; bus #A20 to Lipnica leaves here.",
+    "description": "Tue 5, Fri 8\nTrain from Katowice on Tue 5, from Kraków on Fri 8; bus #A20 to Lipnica leaves here.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -210,7 +210,7 @@
    },
    "properties": {
     "name": "Lipnica Murowana Rynek (Bus Stop)",
-    "description": "Fri 8\nBus #A20 from Bochnia, about every 2 hours.",
+    "description": "Fri 8\nBus #A20 from Bochnia, 08:30 to 09:19.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-bus.png",
      "iconClass": "Raw",
