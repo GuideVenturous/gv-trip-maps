@@ -6,13 +6,13 @@
    "geometry": {
     "type": "Point",
     "coordinates": [
-     18.8,
-     50.43003
+     18.80709,
+     50.42702
     ]
    },
    "properties": {
     "name": "Black Trout Adit",
-    "description": "Mon 4\nBoat ride underground at 12:00. Part of the Tarnowskie Góry site. Pin on the Ewa shaft; check where our tour starts.",
+    "description": "Mon 4\nBoat ride underground at 12:00. Meet at the Sylwester shaft (this pin) at 11:45. Staff there say if the boats start here or at the Ewa shaft, about 600 m away. Part of the Tarnowskie Góry site.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-poi-mine.png",
      "iconClass": "Raw",
