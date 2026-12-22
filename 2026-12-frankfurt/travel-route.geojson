@@ -37,6 +37,14 @@
       50.0513
      ],
      [
+      8.63305,
+      50.06821
+     ],
+     [
+      8.63724,
+      50.08077
+     ],
+     [
       8.66258,
       50.10665
      ]
@@ -44,7 +52,7 @@
    },
    "properties": {
     "name": "#S8 or #S9, Airport - Frankfurt Hbf",
-    "description": "Sun 27, Wed 30\nStraight line between stations, not the exact track",
+    "description": "Sun 27, Wed 30\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -62,8 +70,36 @@
       50.10665
      ],
      [
+      8.67039,
+      50.08382
+     ],
+     [
+      8.66572,
+      50.05325
+     ],
+     [
+      8.66126,
+      50.02273
+     ],
+     [
+      8.6568,
+      49.99362
+     ],
+     [
+      8.64552,
+      49.9133
+     ],
+     [
       8.62941,
       49.87285
+     ],
+     [
+      8.65407,
+      49.89211
+     ],
+     [
+      8.67989,
+      49.90714
      ],
      [
       8.74596,
@@ -73,7 +109,7 @@
    },
    "properties": {
     "name": "#RE60 and #RB75, Frankfurt - Darmstadt - Messel",
-    "description": "Sun 27\nStraight line between stations, not the exact track",
+    "description": "Sun 27\nFollows the stations on the way, not the exact track. The #RE60 does not stop at all of them.",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -301,6 +337,18 @@
       50.10665
      ],
      [
+      8.64444,
+      50.10439
+     ],
+     [
+      8.65582,
+      50.11171
+     ],
+     [
+      8.63894,
+      50.11941
+     ],
+     [
       8.60701,
       50.12479
      ]
@@ -308,7 +356,7 @@
    },
    "properties": {
     "name": "#S3, #S4 or #S5, Frankfurt Hbf - Rödelheim",
-    "description": "every day\nStraight line between stations, not the exact track",
+    "description": "every day\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -326,6 +374,42 @@
       50.10665
      ],
      [
+      8.67039,
+      50.08382
+     ],
+     [
+      8.66572,
+      50.05325
+     ],
+     [
+      8.66126,
+      50.02273
+     ],
+     [
+      8.6568,
+      49.99362
+     ],
+     [
+      8.64552,
+      49.9133
+     ],
+     [
+      8.62941,
+      49.87285
+     ],
+     [
+      8.62596,
+      49.81447
+     ],
+     [
+      8.60364,
+      49.7605
+     ],
+     [
+      8.61325,
+      49.7016
+     ],
+     [
       8.61707,
       49.68142
      ],
@@ -337,7 +421,7 @@
    },
    "properties": {
     "name": "#RE60 and #RB63, Frankfurt - Bensheim - Lorsch",
-    "description": "Mon 28\nStraight line between stations, not the exact track",
+    "description": "Mon 28\nFollows the stations on the way, not the exact track. The #RE60 does not stop at all of them.",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -355,6 +439,18 @@
       50.12479
      ],
      [
+      8.58721,
+      50.17383
+     ],
+     [
+      8.58485,
+      50.18592
+     ],
+     [
+      8.58715,
+      50.19896
+     ],
+     [
       8.62112,
       50.22002
      ]
@@ -362,7 +458,7 @@
    },
    "properties": {
     "name": "#S5, Rödelheim - Bad Homburg",
-    "description": "Tue 29\nStraight line between stations, not the exact track",
+    "description": "Tue 29\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -380,6 +476,38 @@
       50.22002
      ],
      [
+      8.61424,
+      50.22186
+     ],
+     [
+      8.61771,
+      50.2285
+     ],
+     [
+      8.61078,
+      50.23287
+     ],
+     [
+      8.60714,
+      50.23116
+     ],
+     [
+      8.59052,
+      50.23817
+     ],
+     [
+      8.5925,
+      50.24488
+     ],
+     [
+      8.58754,
+      50.2574
+     ],
+     [
+      8.56739,
+      50.26796
+     ],
+     [
       8.56754,
       50.26858
      ]
@@ -387,7 +515,7 @@
    },
    "properties": {
     "name": "Bus #5, Bad Homburg - Saalburg",
-    "description": "Tue 29\nStraight line between stations, not the exact track",
+    "description": "Tue 29\nFollows the main bends of the road, not every curve",
     "_umap_options": {
      "color": "#C5E1A5",
      "weight": 6,
