@@ -84,6 +84,22 @@
    "features": [],
    "rank": 3,
    "properties": {
+    "name": "UNESCO Components",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2026-12-frankfurt/unesco-components.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 4,
+   "properties": {
     "name": "UNESCO Sites",
     "displayOnLoad": true,
     "browsable": true,
