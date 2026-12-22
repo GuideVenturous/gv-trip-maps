@@ -144,7 +144,7 @@
    },
    "properties": {
     "name": "Lorsch station",
-    "description": "Mon 28",
+    "description": "Mon 28\nThe station for Lorsch Abbey.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -188,7 +188,7 @@
    },
    "properties": {
     "name": "Saalburg bus stop",
-    "description": "Tue 29",
+    "description": "Tue 29\nBus #5 from Bad Homburg stops here, next to the fort.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-bus.png",
      "iconClass": "Raw",
