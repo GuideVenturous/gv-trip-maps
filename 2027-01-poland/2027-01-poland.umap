@@ -1,0 +1,147 @@
+{
+ "type": "umap",
+ "geometry": {
+  "type": "Point",
+  "coordinates": [
+   19.661095,
+   50.152455
+  ]
+ },
+ "properties": {
+  "name": "GuideVenturous - Poland Trip, 3-8 Jan 2027",
+  "description": "UNESCO World Heritage sites in southern Poland, by train and bus. Plan, may still change.\nIcons: Map Icon Collection (mapiconcollection), CC BY 4.0. The UNESCO World Heritage emblem belongs to UNESCO and is not covered by this licence.",
+  "zoom": 7,
+  "center": [
+   19.661095,
+   50.152455
+  ],
+  "tilelayer": {
+   "name": "OSM Forte EN",
+   "tms": false,
+   "minZoom": 0,
+   "maxZoom": 20,
+   "url_template": "https://{s}.forte.tiles.quaidorsay.fr/en/{z}/{x}/{y}.png",
+   "attribution": "map data © [[http://osm.org/copyright|OpenStreetMap contributors]] under ODbL - tiles © [[https://github.com/tilery/pianoforte|Min. Aff. Étrangères]]"
+  },
+  "zoomControl": true,
+  "fullscreenControl": true,
+  "locateControl": true,
+  "embedControl": true,
+  "onLoadPanel": "none",
+  "longCredit": "Icons: Map Icon Collection (mapiconcollection), CC BY 4.0. The UNESCO World Heritage emblem belongs to UNESCO and is not covered by this licence."
+ },
+ "layers": [
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 0,
+   "properties": {
+    "name": "Travel Route",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/travel-route.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 1,
+   "properties": {
+    "name": "Accommodation",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/accommodation.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 2,
+   "properties": {
+    "name": "POI - Points of Interest",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/poi-points-of-interest.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 3,
+   "properties": {
+    "name": "Transportation",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/transportation.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 4,
+   "properties": {
+    "name": "UNESCO Components",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/unesco-components.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 5,
+   "properties": {
+    "name": "UNESCO Tentative",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/unesco-tentative.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  },
+  {
+   "type": "FeatureCollection",
+   "features": [],
+   "rank": 6,
+   "properties": {
+    "name": "UNESCO Sites",
+    "displayOnLoad": true,
+    "browsable": true,
+    "inCaption": true,
+    "remoteData": {
+     "url": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/2027-01-poland/unesco-sites.geojson",
+     "format": "geojson",
+     "dynamic": false
+    }
+   }
+  }
+ ]
+}
