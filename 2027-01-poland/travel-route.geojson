@@ -677,13 +677,53 @@
       50.23784
      ],
      [
-      19.20037,
-      50.04207
+      19.41413,
+      50.14453
+     ],
+     [
+      19.94789,
+      50.06842
+     ],
+     [
+      19.94803,
+      50.05708
+     ],
+     [
+      19.95698,
+      50.04844
+     ],
+     [
+      19.97479,
+      50.03502
+     ],
+     [
+      19.99832,
+      50.02662
+     ],
+     [
+      20.02985,
+      50.0215
+     ],
+     [
+      20.05074,
+      50.01816
+     ],
+     [
+      20.16906,
+      50.01812
+     ],
+     [
+      20.30148,
+      50.00171
+     ],
+     [
+      20.43095,
+      49.97734
      ]
     ]
    },
    "properties": {
-    "name": "Train, Katowice - Oświęcim",
+    "name": "Train, Katowice - Kraków - Bochnia",
     "description": "Tue 5\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
@@ -698,22 +738,22 @@
     "type": "LineString",
     "coordinates": [
      [
-      19.20037,
-      50.04207
+      19.94789,
+      50.06842
      ],
      [
       19.41413,
       50.14453
      ],
      [
-      19.94789,
-      50.06842
+      19.20037,
+      50.04207
      ]
     ]
    },
    "properties": {
-    "name": "Train, Oświęcim - Kraków",
-    "description": "Tue 5\nFollows the stops on the way, not the exact track",
+    "name": "Train, Kraków - Oświęcim and back",
+    "description": "Thu 7\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -839,7 +879,7 @@
    },
    "properties": {
     "name": "Train, Kraków - Kalwaria Zebrzydowska and back",
-    "description": "Thu 7\nFollows the stops on the way, not the exact track",
+    "description": "Wed 6\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -896,7 +936,7 @@
    },
    "properties": {
     "name": "Train, Kraków - Bochnia and back",
-    "description": "Thu 7, Fri 8\nFollows the stops on the way, not the exact track",
+    "description": "Tue 5 (one way), Fri 8\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
