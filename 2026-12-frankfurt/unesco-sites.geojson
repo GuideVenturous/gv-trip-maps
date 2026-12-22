@@ -1,0 +1,93 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.75459,
+     49.91401
+    ]
+   },
+   "properties": {
+    "name": "Messel Pit Fossil Site",
+    "description": "Sun 27\nUNESCO 720. Fossils from about 48 million years ago. Pin on the visitor centre.\n[[https://whc.unesco.org/en/list/720|UNESCO page]]",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-gvtype-paleontology.png",
+     "iconClass": "Raw",
+     "iconSize": 48,
+     "iconOpacity": 1,
+     "showLabel": true,
+     "labelDirection": "right"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.56892,
+     49.65396
+    ]
+   },
+   "properties": {
+    "name": "Lorsch Abbey",
+    "description": "Mon 28\nUNESCO 515. Pin on the Königshalle, the old gate hall.\n[[https://whc.unesco.org/en/list/515|UNESCO page]]",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-gvtype-religious-site.png",
+     "iconClass": "Raw",
+     "iconSize": 48,
+     "iconOpacity": 1,
+     "showLabel": true,
+     "labelDirection": "right"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.5785,
+     49.65653
+    ]
+   },
+   "properties": {
+    "name": "Altenmünster, Lorsch",
+    "description": "Mon 28\nUNESCO 515. The place of the first monastery at Lorsch.\n[[https://whc.unesco.org/en/list/515|UNESCO page]]",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-gvtype-religious-site.png",
+     "iconClass": "Raw",
+     "iconSize": 48,
+     "iconOpacity": 1,
+     "showLabel": true,
+     "labelDirection": "right"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     8.56655,
+     50.27173
+    ]
+   },
+   "properties": {
+    "name": "Saalburg Roman Fort",
+    "description": "Tue 29\nUNESCO 430, Frontiers of the Roman Empire.\n[[https://whc.unesco.org/en/list/430|UNESCO page]]",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-gvtype-archaeological-site.png",
+     "iconClass": "Raw",
+     "iconSize": 48,
+     "iconOpacity": 1,
+     "showLabel": true,
+     "labelDirection": "right"
+    }
+   }
+  }
+ ]
+}
