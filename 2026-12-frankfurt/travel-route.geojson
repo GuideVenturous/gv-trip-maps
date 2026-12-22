@@ -18,7 +18,7 @@
    },
    "properties": {
     "name": "Flight, Prague - Frankfurt and back",
-    "description": "Sun 27, Wed 30\nDirect flight, straight line\nDashed: ticket not bought yet",
+    "description": "Sun 27, Wed 30\nDirect flight, straight line",
     "_umap_options": {
      "color": "#CE93D8",
      "weight": 6,
