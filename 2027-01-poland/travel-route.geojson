@@ -622,11 +622,12 @@
    },
    "properties": {
     "name": "FlixBus, Prague - Katowice",
-    "description": "Sun 3\nFollows the stops on the way, not the exact track",
+    "description": "Sun 3\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#C5E1A5",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -655,11 +656,12 @@
    },
    "properties": {
     "name": "Train, Katowice - Tarnowskie Góry and back",
-    "description": "Mon 4\nFollows the stops on the way, not the exact track",
+    "description": "Mon 4\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -684,11 +686,12 @@
    },
    "properties": {
     "name": "Train, Katowice - Oświęcim",
-    "description": "Tue 5\nFollows the stops on the way, not the exact track",
+    "description": "Tue 5\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -713,11 +716,12 @@
    },
    "properties": {
     "name": "Train, Oświęcim - Kraków",
-    "description": "Tue 5\nFollows the stops on the way, not the exact track",
+    "description": "Tue 5\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -770,11 +774,12 @@
    },
    "properties": {
     "name": "Train, Kraków - Wieliczka and back",
-    "description": "Wed 6\nFollows the stops on the way, not the exact track",
+    "description": "Wed 6\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -839,11 +844,12 @@
    },
    "properties": {
     "name": "Train, Kraków - Kalwaria Zebrzydowska and back",
-    "description": "Thu 7\nFollows the stops on the way, not the exact track",
+    "description": "Thu 7\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -896,11 +902,12 @@
    },
    "properties": {
     "name": "Train, Kraków - Bochnia and back",
-    "description": "Thu 7, Fri 8\nFollows the stops on the way, not the exact track",
+    "description": "Thu 7, Fri 8\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   },
@@ -941,11 +948,12 @@
    },
    "properties": {
     "name": "Bus #A20, Bochnia - Lipnica Murowana and back",
-    "description": "Fri 8\nFollows the stops on the way, not the exact track",
+    "description": "Fri 8\nFollows the stops on the way, not the exact track\nDashed: ticket not bought yet",
     "_umap_options": {
      "color": "#C5E1A5",
      "weight": 6,
-     "opacity": 1
+     "opacity": 1,
+     "dashArray": "14,12"
     }
    }
   }
