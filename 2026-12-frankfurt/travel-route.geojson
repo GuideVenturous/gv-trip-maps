@@ -18,7 +18,7 @@
    },
    "properties": {
     "name": "Flight, Prague - Frankfurt and back",
-    "description": "Sun 27, Wed 30\nDirect flight, straight line",
+    "description": "Old plan, day 1, day 4\nDirect flight, straight line",
     "_umap_options": {
      "color": "#CE93D8",
      "weight": 6,
@@ -52,7 +52,7 @@
    },
    "properties": {
     "name": "#S8 or #S9, Airport - Frankfurt Hbf",
-    "description": "Sun 27, Wed 30\nFollows the stops on the way, not the exact track",
+    "description": "Old plan, day 1, day 4\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -109,7 +109,7 @@
    },
    "properties": {
     "name": "#RE60 and #RB75, Frankfurt - Darmstadt - Messel",
-    "description": "Sun 27\nFollows the stations on the way, not the exact track. The #RE60 does not stop at all of them.",
+    "description": "Old plan, day 1\nFollows the stations on the way, not the exact track. The #RE60 does not stop at all of them.",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -318,7 +318,7 @@
    },
    "properties": {
     "name": "Walk, Messel station - visitor centre and back",
-    "description": "Sun 27\nAbout 2 km each way, allow 30 min. Real path, with some steps near the visitor centre.",
+    "description": "Old plan, day 1\nAbout 2 km each way, allow 30 min. Real path, with some steps near the visitor centre.",
     "_umap_options": {
      "color": "#BCAAA4",
      "weight": 6,
@@ -356,7 +356,7 @@
    },
    "properties": {
     "name": "#S3, #S4 or #S5, Frankfurt Hbf - Rödelheim",
-    "description": "every day\nFollows the stops on the way, not the exact track",
+    "description": "Old plan, every day\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -421,7 +421,7 @@
    },
    "properties": {
     "name": "#RE60 and #RB63, Frankfurt - Bensheim - Lorsch",
-    "description": "Mon 28\nFollows the stations on the way, not the exact track. The #RE60 does not stop at all of them.",
+    "description": "Old plan, day 2\nFollows the stations on the way, not the exact track. The #RE60 does not stop at all of them.",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -458,7 +458,7 @@
    },
    "properties": {
     "name": "#S5, Rödelheim - Bad Homburg",
-    "description": "Tue 29\nFollows the stops on the way, not the exact track",
+    "description": "Old plan, day 3\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -515,7 +515,7 @@
    },
    "properties": {
     "name": "Bus #5, Bad Homburg - Saalburg",
-    "description": "Tue 29\nFollows the main bends of the road, not every curve",
+    "description": "Old plan, day 3\nFollows the main bends of the road, not every curve",
     "_umap_options": {
      "color": "#C5E1A5",
      "weight": 6,
