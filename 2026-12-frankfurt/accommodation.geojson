@@ -1,27 +1,4 @@
 {
  "type": "FeatureCollection",
- "features": [
-  {
-   "type": "Feature",
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     8.59667,
-     50.12771
-    ]
-   },
-   "properties": {
-    "name": "Tower Hotel Frankfurt",
-    "description": "Sun 27 - Wed 30\nOur stay, 3 nights.",
-    "_umap_options": {
-     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-accommodation-hotel.png",
-     "iconClass": "Raw",
-     "iconSize": 48,
-     "iconOpacity": 1,
-     "showLabel": true,
-     "labelDirection": "right"
-    }
-   }
-  }
- ]
+ "features": []
 }
