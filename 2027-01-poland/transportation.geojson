@@ -12,7 +12,7 @@
    },
    "properties": {
     "name": "Florenc Bus Station, Prague",
-    "description": "Sun 3\nFlixBus to Katowice at 07:10 (planned).",
+    "description": "Mon 4\nFlixBus to Katowice at 07:10 (planned).",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-coach-station.png",
      "iconClass": "Raw",
@@ -34,7 +34,7 @@
    },
    "properties": {
     "name": "Katowice Bus Station (Sądowa)",
-    "description": "Sun 3\nFlixBus arrives at 13:00 (planned).",
+    "description": "Mon 4\nFlixBus arrives at 13:00 (planned).",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-coach-station.png",
      "iconClass": "Raw",
@@ -56,7 +56,7 @@
    },
    "properties": {
     "name": "Katowice Railway Station",
-    "description": "Sun 3 - Tue 5\nKatowice is our first base, 2 nights.",
+    "description": "Mon 4 - Wed 6\nKatowice is our first base, 2 nights.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train-main-station.png",
      "iconClass": "Raw",
@@ -78,7 +78,7 @@
    },
    "properties": {
     "name": "Tarnowskie Góry Railway Station",
-    "description": "Mon 4",
+    "description": "Tue 5",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -100,7 +100,7 @@
    },
    "properties": {
     "name": "Oświęcim Railway Station",
-    "description": "Thu 7\nTrain from Kraków and back.",
+    "description": "Sat 9\nTrain from Kraków and back.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -122,7 +122,7 @@
    },
    "properties": {
     "name": "Kraków Główny",
-    "description": "Tue 5 - Fri 8\nMain station. Kraków is our second base, 3 nights.",
+    "description": "Wed 6 - Sun 10\nMain station. Kraków is our second base, 4 nights.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train-main-station.png",
      "iconClass": "Raw",
@@ -144,7 +144,7 @@
    },
    "properties": {
     "name": "Wieliczka Rynek-Kopalnia Station",
-    "description": "Wed 6\nTrain from Kraków Główny.",
+    "description": "Thu 7\nTrain from Kraków Główny.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -166,7 +166,7 @@
    },
    "properties": {
     "name": "Kalwaria Zebrzydowska Lanckorona Station",
-    "description": "Wed 6\nTrain from Kraków Główny.",
+    "description": "Thu 7\nTrain from Kraków Główny.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -188,7 +188,7 @@
    },
    "properties": {
     "name": "Bochnia Railway Station",
-    "description": "Tue 5, Fri 8\nTrain from Katowice on Tue 5, from Kraków on Fri 8; bus #A20 to Lipnica leaves here.",
+    "description": "Fri 8\nTrain from Kraków; bus #A20 to Lipnica leaves here.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -213,6 +213,28 @@
     "description": "Fri 8\nBus #A20 from Bochnia, 08:30 to 09:19.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-bus.png",
+     "iconClass": "Raw",
+     "iconSize": 36,
+     "iconOpacity": 1,
+     "showLabel": null,
+     "labelDirection": "right"
+    }
+   }
+  },
+  {
+   "type": "Feature",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     14.43609,
+     50.08296
+    ]
+   },
+   "properties": {
+    "name": "Prague Main Station (Praha hl.n.)",
+    "description": "Sun 10\nTrain from Kraków arrives at 16:49 (planned).",
+    "_umap_options": {
+     "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train-main-station.png",
      "iconClass": "Raw",
      "iconSize": 36,
      "iconOpacity": 1,
