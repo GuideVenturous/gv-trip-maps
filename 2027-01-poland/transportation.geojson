@@ -100,7 +100,7 @@
    },
    "properties": {
     "name": "Oświęcim Railway Station",
-    "description": "Sat 9\nTrain from Kraków and back.",
+    "description": "Fri 8\nTrain from Kraków and back.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -188,7 +188,7 @@
    },
    "properties": {
     "name": "Bochnia Railway Station",
-    "description": "Fri 8\nTrain from Kraków; bus #A20 to Lipnica leaves here.",
+    "description": "Sat 9\nTrain from Kraków; bus #A20 to Lipnica leaves here.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train.png",
      "iconClass": "Raw",
@@ -210,7 +210,7 @@
    },
    "properties": {
     "name": "Lipnica Murowana Rynek (Bus Stop)",
-    "description": "Fri 8\nBus #A20 from Bochnia, 08:30 to 09:19.",
+    "description": "Sat 9\nBus #A20 from Bochnia, 08:30 to 09:19.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-bus.png",
      "iconClass": "Raw",
