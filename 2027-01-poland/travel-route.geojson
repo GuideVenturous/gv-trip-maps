@@ -717,7 +717,7 @@
    },
    "properties": {
     "name": "Train, Kraków - Oświęcim and back",
-    "description": "Sat 9\nFollows the stops on the way, not the exact track",
+    "description": "Fri 8\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -900,7 +900,7 @@
    },
    "properties": {
     "name": "Train, Kraków - Bochnia and back",
-    "description": "Fri 8\nFollows the stops on the way, not the exact track",
+    "description": "Sat 9\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#FFCC80",
      "weight": 6,
@@ -945,7 +945,7 @@
    },
    "properties": {
     "name": "Bus #A20, Bochnia - Lipnica Murowana and back",
-    "description": "Fri 8\nFollows the stops on the way, not the exact track",
+    "description": "Sat 9\nFollows the stops on the way, not the exact track",
     "_umap_options": {
      "color": "#C5E1A5",
      "weight": 6,
