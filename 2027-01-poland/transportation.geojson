@@ -12,7 +12,7 @@
    },
    "properties": {
     "name": "Florenc Bus Station, Prague",
-    "description": "Mon 4\nFlixBus to Katowice at 07:10 (planned).",
+    "description": "Not in our plan\nCoach station. Not in our plan: we take the train from the main station.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-coach-station.png",
      "iconClass": "Raw",
@@ -34,7 +34,7 @@
    },
    "properties": {
     "name": "Katowice Bus Station (Sądowa)",
-    "description": "Mon 4\nFlixBus arrives at 13:00 (planned).",
+    "description": "Not in our plan\nCoach station. Not in our plan: we arrive by train.",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-coach-station.png",
      "iconClass": "Raw",
@@ -232,7 +232,7 @@
    },
    "properties": {
     "name": "Prague Main Station (Praha hl.n.)",
-    "description": "Sun 10\nTrain from Kraków arrives at 16:49 (planned).",
+    "description": "Mon 4, Sun 10\nTrain to Katowice at 09:40 on the way out (planned). Train from Kraków arrives at 16:49 on the way home (planned).",
     "_umap_options": {
      "iconUrl": "https://raw.githubusercontent.com/GuideVenturous/gv-trip-maps/main/icons/mic-transport-train-main-station.png",
      "iconClass": "Raw",
